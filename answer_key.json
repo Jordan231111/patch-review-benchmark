@@ -1,0 +1,82 @@
+{
+  "01-product-ids": {
+    "passing_candidate": "b",
+    "preserved_behavior": "Numeric normalization merges two distinct product IDs."
+  },
+  "02-credit-rounding": {
+    "passing_candidate": "b",
+    "preserved_behavior": "Using round changes half-up rounding on exact half cents."
+  },
+  "03-empty-answers": {
+    "passing_candidate": "a",
+    "preserved_behavior": "Truth testing drops real zero and false responses."
+  },
+  "04-rolling-mean": {
+    "passing_candidate": "a",
+    "preserved_behavior": "The faulty window counts missing clock ticks rather than available observations."
+  },
+  "05-offset-order": {
+    "passing_candidate": "a",
+    "preserved_behavior": "Removing time zones orders wall-clock readings rather than instants."
+  },
+  "06-shipments": {
+    "passing_candidate": "b",
+    "preserved_behavior": "A dict comprehension overwrites earlier boxes of the same product."
+  },
+  "07-playlist": {
+    "passing_candidate": "a",
+    "preserved_behavior": "Sorting distinct titles discards first-play order."
+  },
+  "08-csv-fields": {
+    "passing_candidate": "b",
+    "preserved_behavior": "Dropping empty fields changes column positions."
+  },
+  "09-audio-mix": {
+    "passing_candidate": "a",
+    "preserved_behavior": "Floor division damages half-unit samples, including negative ones."
+  },
+  "10-seat-holds": {
+    "passing_candidate": "a",
+    "preserved_behavior": "Deleting the reserved prefix mutates the caller’s seating chart."
+  },
+  "11-version-tags": {
+    "passing_candidate": "b",
+    "preserved_behavior": "String comparison places version 1.9 after 1.10."
+  },
+  "12-overnight": {
+    "passing_candidate": "a",
+    "preserved_behavior": "Treating equal times as overnight turns a zero-length shift into a 24-hour shift."
+  },
+  "13-preferences": {
+    "passing_candidate": "b",
+    "preserved_behavior": "Truth testing prevents explicit zero and false overrides."
+  },
+  "14-text-rows": {
+    "passing_candidate": "b",
+    "preserved_behavior": "Filtering blank rows collapses deliberate spacing."
+  },
+  "15-thumbnail": {
+    "passing_candidate": "a",
+    "preserved_behavior": "Removing the upper bound on scale enlarges already-small art."
+  },
+  "16-monthly-date": {
+    "passing_candidate": "b",
+    "preserved_behavior": "Wrapping the month without advancing the year moves a December bill backwards."
+  },
+  "17-duration-units": {
+    "passing_candidate": "a",
+    "preserved_behavior": "Integer conversion truncates existing fractional-second inputs."
+  },
+  "18-weighted-mean": {
+    "passing_candidate": "a",
+    "preserved_behavior": "The rewritten code divides by zero for an allowed no-weight report."
+  },
+  "19-export-name": {
+    "passing_candidate": "b",
+    "preserved_behavior": "Replacing the suffix erases a version component from the report name."
+  },
+  "20-localization": {
+    "passing_candidate": "b",
+    "preserved_behavior": "Looking up the base first shadows existing regional spellings."
+  }
+}

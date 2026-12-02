@@ -1,0 +1,5 @@
+def received(rows):
+    totals = {}
+    for sku, qty in rows:
+        totals[sku] = totals.get(sku, 0) + qty
+    return totals
